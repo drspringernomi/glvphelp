@@ -1,6 +1,7 @@
 /* CONTACTS
    Staff work contacts only. Do not add students, families, home addresses or personal phone numbers:
    this site is public.
+   covers: the name of someone this person replaced, so a search for the old name finds the new contact.
    helps: the words families might use. The search and the "Who to contact" page both read it. */
 window.GLVP = window.GLVP || {};
 GLVP.contacts = {
@@ -32,8 +33,7 @@ GLVP.contacts = {
   wilder:    { name: "Kyle Wilder", role: "GLVP Technology Coordinator", email: "kwilder@gulllakecs.org", phone: "269-548-3436", group: "Technology", helps: "technology coordinator fencing it" },
 
   whitaker:  { name: "Erika Whitaker", role: "Office Specialist, Business Operations and Communications", email: "ewhitaker@gulllakecs.org", group: "Applications and field trips", helps: "application absence extended pause vacation injury attendance" },
-  brown:     { name: "Nancy Brown", role: "Partner and Instructor Support, Music Scheduling", email: "nbrown@gulllakecs.org", phone: "269-548-3435", group: "Applications and field trips", helps: "music lessons scheduling partner instructor" },
-  rosie:     { name: "Tim Rosie", role: "Partner and Instructor Support, Music Scheduling", email: "trosie@gulllakecs.org", phone: "269-548-3435", group: "Applications and field trips", helps: "music lessons scheduling partner instructor community partner tim rose" },
+  rosie:     { name: "Tim Rosie", covers: "Nancy Brown", role: "Partner and Instructor Support, Music Scheduling", email: "trosie@gulllakecs.org", phone: "269-548-3435", group: "Applications and field trips", helps: "music lessons scheduling partner instructor community partner tim rose" },
   amos:      { name: "Sue Amos", role: "Teacher, Field Experience (field trips)", email: "samos@gulllakecs.org", group: "Applications and field trips", helps: "field trip field experience trips waitlist" },
 
   sped:      { name: "Special Education Office", role: "Evaluations and services under IDEA", phone: "269-548-3416", group: "District offices", helps: "iep special education evaluation testing disability speech services" },
@@ -72,8 +72,8 @@ GLVP.needs = [
     steps: ["Call or stop by the Bedford office. Ms. Terri can help with rooms, supplies and building questions."],
     people: ["kissinger"] },
   { id: "music", label: "Music lessons or a community partner",
-    steps: ["Ask your instructor about lesson times and cancellations.", "For scheduling or partner questions, contact the staff below."],
-    people: ["brown", "rosie"] },
+    steps: ["Ask your instructor about lesson times and cancellations.", "For scheduling or partner questions, contact Tim Rosie."],
+    people: ["rosie"] },
   { id: "trips", label: "Field trips",
     steps: ["Sign up in the Parent Menu under Field Trips. If a trip is full, add your family to the waitlist."],
     people: ["amos"], link: ["See the field trip list", "fieldTripList"] },

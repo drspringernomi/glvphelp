@@ -206,7 +206,9 @@
     const named = people.filter(p => p.c.email && plain.some(w => p.name.includes(w) || (w.length > 5 && p.name.some(n => n.length > 5 && near(w, n, 1)))));
     const best = Math.max(0, ...named.map(p => plain.filter(w => p.name.includes(w)).length));
     const byName = named.filter(p => plain.filter(w => p.name.includes(w)).length >= best);
-    if (byName.length && byName.length <= 3) out.people = byName.map(p => p.id);
+    const covering = people.filter(p => p.c.covers && low.includes(p.c.covers.toLowerCase()));
+    if (covering.length) { out.people = covering.map(p => p.id); out.byRole = true; }
+    else if (byName.length && byName.length <= 3) out.people = byName.map(p => p.id);
 
     else if (q.length && top < 0.5) {
       const byRole = people.filter(p => p.c.email && q.every(w => p.role.has(w)));

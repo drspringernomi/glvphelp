@@ -571,7 +571,7 @@ Off-site partners make their own decisions, so contact your instructor directly.
 { id: "instructor-contact", t: "apps", q: "How do I contact an application instructor?",
   also: ["instructor phone number", "instructor email", "music teacher contact", "reach my child's piano teacher", "coach contact"],
   a: `Sign in to the [Parent Menu](link:parentMenu) and open Instructional Staff Show under Applications 26-27. This site doesn't list instructors' personal phone numbers or email addresses.`,
-  who: ["brown", "rosie"], links: [["Instructional Staff Show", "staffShow"]], src: "GLVP Parent Menu" },
+  who: ["rosie"], links: [["Instructional Staff Show", "staffShow"]], src: "GLVP Parent Menu" },
 
 { id: "transport", t: "apps", q: "Is there transportation to applications?",
   also: ["bus", "ride to Bedford", "transportation plan", "do you provide a bus"],
@@ -586,16 +586,16 @@ Students in the Field Experience course must still complete one GLOBE lesson eac
   who: ["amos"], links: [["Full list of field trips", "fieldTripList"], ["Field trip registration", "fieldTripSignup"]], src: "Field Experience staff page; Parent Menu" },
 
 { id: "music-lessons", t: "apps", q: "How do private music lessons work?",
-  also: ["piano lessons", "guitar lessons", "violin lessons", "voice lessons", "drum lessons", "learn an instrument"],
+  also: ["who schedules music lessons", "schedule a music lesson", "piano lessons", "guitar lessons", "violin lessons", "voice lessons", "drum lessons", "learn an instrument"],
   a: `Music lessons are applications that go with a virtual music course. Several instructors teach at Bedford each week, and others teach in their studios or online.
 
 See lesson days on the [Bedford schedule](#schedule), or browse [music instructors](#partners).`,
-  who: ["brown", "rosie"], src: "GLVP Bedford Schedule page; Instructional Staff by Career Pathway" },
+  who: ["rosie"], src: "GLVP Bedford Schedule page; Instructional Staff by Career Pathway" },
 
 { id: "recital", t: "apps", q: "When are the GLVP recitals?",
   also: ["recital", "music recital", "piano recital", "concert", "student performance"],
   a: `The spring recitals are **Monday, May 10, 2027, at 6:15 pm and 7:00 pm** at the Gull Lake Center for the Fine Arts. Ask your music instructor how to take part.`,
-  who: ["brown", "rosie"], src: "GLVP calendar, December 2026" },
+  who: ["rosie"], src: "GLVP calendar, December 2026" },
 
 /* ---------- Bedford ---------- */
 { id: "bedford-schedule", t: "bedford", q: "What applications are at Bedford and when?",
